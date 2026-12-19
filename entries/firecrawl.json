@@ -1,0 +1,17 @@
+{
+  "name": "Firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "description": "Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.",
+  "category": "research-data",
+  "tags": [
+    "scraping",
+    "markdown",
+    "rag"
+  ],
+  "github": "https://github.com/firecrawl/firecrawl",
+  "license": "AGPL-3.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

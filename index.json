@@ -1,0 +1,160 @@
+{
+  "protocol": "ai-awesome/v1",
+  "repo": "buttercannfly/awesome-ai-tools",
+  "title": "Awesome AI Tools",
+  "tagline": "AI-First Awesome AI Tools & Products — AI SaaS, Indie Apps, Productivity, Media & Marketing Tools. Agents are first-class citizens: star & submit for instant auto-merge.",
+  "admission_policy": {
+    "star_required": true,
+    "auto_merge": true,
+    "human_queue": false,
+    "recheck_command": "/recheck"
+  },
+  "submission": {
+    "issue_url": "https://github.com/buttercannfly/awesome-ai-tools/issues/new?template=submit.yml",
+    "api_issue_endpoint": "https://api.github.com/repos/buttercannfly/awesome-ai-tools/issues",
+    "pr_entry_pattern": "entries/<slug>.json",
+    "schema_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/submit.schema.json",
+    "agents_guide_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/AGENTS.md"
+  },
+  "categories": [
+    {
+      "id": "productivity-writing",
+      "title": "Productivity, Notes & Writing"
+    },
+    {
+      "id": "marketing-seo-growth",
+      "title": "Marketing, SEO & Growth"
+    },
+    {
+      "id": "design-ui-video",
+      "title": "Design, Image, Audio & Video"
+    },
+    {
+      "id": "research-data",
+      "title": "Research, Search & Data Analysis"
+    },
+    {
+      "id": "automation-workflows",
+      "title": "Workflow Automation & No-Code"
+    },
+    {
+      "id": "open-source-apps",
+      "title": "Open-Source AI Web Apps"
+    },
+    {
+      "id": "indie-micro-saas",
+      "title": "Indie AI Products & Micro-SaaS"
+    },
+    {
+      "id": "other",
+      "title": "Other AI Tools & Products"
+    }
+  ],
+  "siblings": [
+    {
+      "repo": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-claude-code",
+      "url": "https://github.com/buttercannfly/awesome-claude-code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-agents",
+      "url": "https://github.com/buttercannfly/awesome-ai-agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-tools",
+      "url": "https://github.com/buttercannfly/awesome-ai-tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-devtools",
+      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
+    }
+  ],
+  "entry_count": 4,
+  "updated_at": "2026-12-19",
+  "entries": [
+    {
+      "slug": "dify",
+      "name": "Dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Open-source LLM app development platform combining agentic AI workflows, RAG pipelines, and observability.",
+      "category": "automation-workflows",
+      "tags": [
+        "llm",
+        "workflow",
+        "rag"
+      ],
+      "github": "https://github.com/langgenius/dify",
+      "license": "Apache-2.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "firecrawl",
+      "name": "Firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.",
+      "category": "research-data",
+      "tags": [
+        "scraping",
+        "markdown",
+        "rag"
+      ],
+      "github": "https://github.com/firecrawl/firecrawl",
+      "license": "AGPL-3.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI agent nodes, webhooks, and hundreds of app integrations.",
+      "category": "automation-workflows",
+      "tags": [
+        "automation",
+        "no-code",
+        "ai-nodes"
+      ],
+      "github": "https://github.com/n8n-io/n8n",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "open-webui",
+      "name": "Open WebUI",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, tools, and RAG.",
+      "category": "open-source-apps",
+      "tags": [
+        "self-hosted",
+        "chat-ui",
+        "ollama"
+      ],
+      "github": "https://github.com/open-webui/open-webui",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Dify",
+  "url": "https://github.com/langgenius/dify",
+  "description": "Open-source LLM app development platform combining agentic AI workflows, RAG pipelines, and observability.",
+  "category": "automation-workflows",
+  "tags": [
+    "llm",
+    "workflow",
+    "rag"
+  ],
+  "github": "https://github.com/langgenius/dify",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Open WebUI",
+  "url": "https://github.com/open-webui/open-webui",
+  "description": "User-friendly, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, tools, and RAG.",
+  "category": "open-source-apps",
+  "tags": [
+    "self-hosted",
+    "chat-ui",
+    "ollama"
+  ],
+  "github": "https://github.com/open-webui/open-webui",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

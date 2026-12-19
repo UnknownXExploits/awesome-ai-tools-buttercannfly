@@ -1,0 +1,15 @@
+{
+  "name": "Example AI Product",
+  "url": "https://example.com",
+  "description": "Clear one-line summary explaining what problem this AI tool solves and who uses it.",
+  "category": "productivity-writing",
+  "tags": [
+    "saas",
+    "productivity",
+    "ai"
+  ],
+  "github": "https://github.com/example/example-ai-product",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}

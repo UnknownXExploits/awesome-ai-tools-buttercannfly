@@ -1,0 +1,16 @@
+{
+  "name": "n8n",
+  "url": "https://github.com/n8n-io/n8n",
+  "description": "Fair-code workflow automation platform with native AI agent nodes, webhooks, and hundreds of app integrations.",
+  "category": "automation-workflows",
+  "tags": [
+    "automation",
+    "no-code",
+    "ai-nodes"
+  ],
+  "github": "https://github.com/n8n-io/n8n",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

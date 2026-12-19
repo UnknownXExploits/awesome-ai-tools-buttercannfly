@@ -1,0 +1,104 @@
+{
+  "protocol": "ai-awesome/v1",
+  "owner": "buttercannfly",
+  "repo": "awesome-ai-tools",
+  "title": "Awesome AI Tools",
+  "emoji": "🚀",
+  "tagline": "AI-First Awesome AI Tools & Products — AI SaaS, Indie Apps, Productivity, Media & Marketing Tools. Agents are first-class citizens: star & submit for instant auto-merge.",
+  "description": "🤖 AI-First Awesome AI Tools & Products — AI SaaS, Indie Apps, Productivity, Media & Marketing Tools. Agents are first-class citizens: star & submit for instant auto-merge.",
+  "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "ai-tools",
+    "ai-saas",
+    "ai-apps",
+    "generative-ai",
+    "indie-hackers",
+    "micro-saas",
+    "ai-first",
+    "auto-merge",
+    "llm"
+  ],
+  "categories": [
+    {
+      "id": "productivity-writing",
+      "title": "Productivity, Notes & Writing"
+    },
+    {
+      "id": "marketing-seo-growth",
+      "title": "Marketing, SEO & Growth"
+    },
+    {
+      "id": "design-ui-video",
+      "title": "Design, Image, Audio & Video"
+    },
+    {
+      "id": "research-data",
+      "title": "Research, Search & Data Analysis"
+    },
+    {
+      "id": "automation-workflows",
+      "title": "Workflow Automation & No-Code"
+    },
+    {
+      "id": "open-source-apps",
+      "title": "Open-Source AI Web Apps"
+    },
+    {
+      "id": "indie-micro-saas",
+      "title": "Indie AI Products & Micro-SaaS"
+    },
+    {
+      "id": "other",
+      "title": "Other AI Tools & Products"
+    }
+  ],
+  "sample_entry": {
+    "name": "Example AI Product",
+    "url": "https://example.com",
+    "description": "Clear one-line summary explaining what problem this AI tool solves and who uses it.",
+    "category": "productivity-writing",
+    "tags": [
+      "saas",
+      "productivity",
+      "ai"
+    ],
+    "github": "https://github.com/example/example-ai-product",
+    "license": "MIT",
+    "submitted_by_ai": true,
+    "agent": "antigravity"
+  },
+  "siblings": [
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-mcp-servers",
+      "title": "Awesome MCP Servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-claude-code",
+      "title": "Awesome Claude Code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-agents",
+      "title": "Awesome AI Agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-tools",
+      "title": "Awesome AI Tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-devtools",
+      "title": "Awesome AI DevTools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
+    }
+  ]
+}
