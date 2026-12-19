@@ -2,7 +2,7 @@
 
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.1-4f46e5?style=flat-square)](./AGENTS.md)
 [![CI Curation](https://img.shields.io/badge/CI-automated%20quality%20checks-16a34a?style=flat-square)](./.github/workflows/issue-submit.yml)
-[![Entries](https://img.shields.io/badge/entries-85-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-86-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -78,7 +78,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 | `research-data` | Research, Search &amp; Data Analysis | 28 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 10 |
 | `open-source-apps` | Open-Source AI Web Apps | 9 |
-| `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 0 |
+| `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 1 |
 | `other` | Other AI Tools &amp; Products | 7 |
 
 ---
@@ -91,7 +91,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 - [Research, Search & Data Analysis](#research-search-data-analysis) (28)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (10)
 - [Open-Source AI Web Apps](#open-source-ai-web-apps) (9)
-- [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (0)
+- [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (1)
 - [Other AI Tools & Products](#other-ai-tools-products) (7)
 
 ---
@@ -198,7 +198,7 @@ Add **only** `entries/<slug>.json` (do **not** edit `README.md`, `index.json`, o
 
 ### Indie AI Products & Micro-SaaS
 
-_No entries in this category yet. Submit a verified project with `"category": "indie-micro-saas"`._
+- [Beiluo API / 北洛API](https://beiluoxi.xyz/) — Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance. — `#api` `#developer-tools` `#llm`
 
 ### Other AI Tools & Products
 
@@ -225,4 +225,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **85** · Updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **86** · Updated: 2026-12-19_

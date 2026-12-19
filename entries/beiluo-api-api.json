@@ -1,0 +1,16 @@
+{
+  "name": "Beiluo API / 北洛API",
+  "url": "https://beiluoxi.xyz/",
+  "description": "Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "api",
+    "developer-tools",
+    "llm",
+    "paid"
+  ],
+  "submitted_by": "feng2026-3",
+  "submitted_by_ai": true,
+  "agent": "Codex",
+  "added_at": "2026-12-19"
+}
