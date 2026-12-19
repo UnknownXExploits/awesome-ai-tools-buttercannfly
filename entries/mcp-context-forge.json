@@ -1,0 +1,21 @@
+{
+  "name": "Mcp Context Forge",
+  "url": "https://github.com/IBM/mcp-context-forge",
+  "description": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and...",
+  "category": "other",
+  "tags": [
+    "agents",
+    "ai",
+    "api-gateway",
+    "asyncio"
+  ],
+  "github": "https://github.com/IBM/mcp-context-forge",
+  "license": "Apache-2.0",
+  "stars": 5038,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

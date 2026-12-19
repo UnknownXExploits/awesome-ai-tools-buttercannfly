@@ -1,0 +1,20 @@
+{
+  "name": "dramaclaw",
+  "url": "https://github.com/dramaclaw/dramaclaw",
+  "description": "A general-purpose AIGC video engine: script to finished film in one pipeline — dramas, ads, product videos, otome games, and more. | 通用 AIGC 视频引擎 —— 从剧本到成片一条流水线，漫剧、广告、电商、乙游皆可",
+  "category": "design-ui-video",
+  "tags": [
+    "ai-agent",
+    "ai-filmmaking",
+    "ai-video",
+    "aigc"
+  ],
+  "github": "https://github.com/dramaclaw/dramaclaw",
+  "stars": 5545,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

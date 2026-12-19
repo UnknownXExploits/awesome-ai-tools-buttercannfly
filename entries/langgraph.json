@@ -1,0 +1,21 @@
+{
+  "name": "langgraph",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "description": "Build resilient agents.",
+  "category": "research-data",
+  "tags": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "chatgpt"
+  ],
+  "github": "https://github.com/langchain-ai/langgraph",
+  "license": "MIT",
+  "stars": 46503,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

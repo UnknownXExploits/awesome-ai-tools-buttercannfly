@@ -1,0 +1,20 @@
+{
+  "name": "LTX 2",
+  "url": "https://github.com/Lightricks/LTX-2",
+  "description": "Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.",
+  "category": "design-ui-video",
+  "tags": [
+    "generative-ai",
+    "ltx",
+    "ltx-2"
+  ],
+  "github": "https://github.com/Lightricks/LTX-2",
+  "license": "Apache-2.0",
+  "stars": 10721,
+  "language": "Python",
+  "pushed_at": "2026-11-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

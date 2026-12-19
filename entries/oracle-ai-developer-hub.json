@@ -1,0 +1,20 @@
+{
+  "name": "Oracle Ai Developer Hub",
+  "url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+  "description": "Reference apps, notebooks, and workshops for RAG, vector and hybrid search, AI agents, and agent memory on Oracle AI Database and OCI Generative AI, with LangChain and LangGraph examples.",
+  "category": "research-data",
+  "tags": [
+    "agent-memory",
+    "agentmemory",
+    "agents",
+    "ai"
+  ],
+  "github": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+  "stars": 4522,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "morphic",
+  "url": "https://github.com/miurla/morphic",
+  "description": "An AI-powered search engine with a generative UI",
+  "category": "design-ui-video",
+  "tags": [
+    "generative-ai",
+    "generative-ui",
+    "nextjs",
+    "ollama"
+  ],
+  "github": "https://github.com/miurla/morphic",
+  "license": "Apache-2.0",
+  "stars": 9430,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

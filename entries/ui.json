@@ -1,0 +1,21 @@
+{
+  "name": "ui",
+  "url": "https://github.com/shadcn-ui/ui",
+  "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+  "category": "design-ui-video",
+  "tags": [
+    "ai",
+    "base-ui",
+    "components",
+    "gen-ui"
+  ],
+  "github": "https://github.com/shadcn-ui/ui",
+  "license": "MIT",
+  "stars": 131000,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Llm Engineer Toolkit",
+  "url": "https://github.com/KalyanKS-NLP/llm-engineer-toolkit",
+  "description": "A curated list of 120+ LLM libraries category wise.",
+  "category": "other",
+  "tags": [
+    "ai-engineer",
+    "generative-ai",
+    "large-language-models",
+    "llm-engineer"
+  ],
+  "github": "https://github.com/KalyanKS-NLP/llm-engineer-toolkit",
+  "license": "Apache-2.0",
+  "stars": 11229,
+  "pushed_at": "2026-10-25",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

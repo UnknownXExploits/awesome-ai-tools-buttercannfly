@@ -1,0 +1,21 @@
+{
+  "name": "potpie",
+  "url": "https://github.com/potpie-ai/potpie",
+  "description": "Context Graph for AI Native SDLC",
+  "category": "research-data",
+  "tags": [
+    "agents",
+    "ai-agents",
+    "artificial-intelligence",
+    "context-graph"
+  ],
+  "github": "https://github.com/potpie-ai/potpie",
+  "license": "Apache-2.0",
+  "stars": 5817,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

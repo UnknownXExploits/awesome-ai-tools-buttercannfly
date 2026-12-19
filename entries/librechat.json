@@ -1,0 +1,21 @@
+{
+  "name": "LibreChat",
+  "url": "https://github.com/LibreChat-AI/LibreChat",
+  "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects,...",
+  "category": "design-ui-video",
+  "tags": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "anthropic"
+  ],
+  "github": "https://github.com/LibreChat-AI/LibreChat",
+  "license": "MIT",
+  "stars": 48374,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

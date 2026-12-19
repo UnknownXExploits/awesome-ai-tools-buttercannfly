@@ -1,0 +1,21 @@
+{
+  "name": "rowboat",
+  "url": "https://github.com/rowboatlabs/rowboat",
+  "description": "Your agent team, in one group chat.",
+  "category": "automation-workflows",
+  "tags": [
+    "agents",
+    "agents-sdk",
+    "ai",
+    "ai-agents"
+  ],
+  "github": "https://github.com/rowboatlabs/rowboat",
+  "license": "Apache-2.0",
+  "stars": 18386,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

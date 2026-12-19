@@ -1,0 +1,20 @@
+{
+  "name": "LLMs From Scratch",
+  "url": "https://github.com/rasbt/LLMs-from-scratch",
+  "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+  "category": "productivity-writing",
+  "tags": [
+    "ai",
+    "artificial-intelligence",
+    "attention-mechanism",
+    "deep-learning"
+  ],
+  "github": "https://github.com/rasbt/LLMs-from-scratch",
+  "stars": 110184,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

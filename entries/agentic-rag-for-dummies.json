@@ -1,0 +1,21 @@
+{
+  "name": "Agentic Rag For Dummies",
+  "url": "https://github.com/GiovanniPasq/agentic-rag-for-dummies",
+  "description": "A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes.",
+  "category": "research-data",
+  "tags": [
+    "agent",
+    "agentic-ai",
+    "agentic-rag",
+    "agents"
+  ],
+  "github": "https://github.com/GiovanniPasq/agentic-rag-for-dummies",
+  "license": "MIT",
+  "stars": 4429,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-11-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

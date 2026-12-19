@@ -1,0 +1,21 @@
+{
+  "name": "metaflow",
+  "url": "https://github.com/Netflix/metaflow",
+  "description": "Build, Manage and Deploy AI/ML Systems",
+  "category": "research-data",
+  "tags": [
+    "agents",
+    "ai",
+    "aws",
+    "azure"
+  ],
+  "github": "https://github.com/Netflix/metaflow",
+  "license": "Apache-2.0",
+  "stars": 10414,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

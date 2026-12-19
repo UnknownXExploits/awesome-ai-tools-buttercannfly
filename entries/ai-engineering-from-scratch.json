@@ -1,0 +1,21 @@
+{
+  "name": "Ai Engineering From Scratch",
+  "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+  "category": "productivity-writing",
+  "tags": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "ai-engineering"
+  ],
+  "github": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "license": "MIT",
+  "stars": 83632,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

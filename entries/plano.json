@@ -1,0 +1,21 @@
+{
+  "name": "plano",
+  "url": "https://github.com/katanemo/plano",
+  "description": "Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestration, and guardrails so you stay focused on your agents core logic.",
+  "category": "research-data",
+  "tags": [
+    "ai-gateway",
+    "ai-gateway-support",
+    "envoy",
+    "envoyproxy"
+  ],
+  "github": "https://github.com/katanemo/plano",
+  "license": "Apache-2.0",
+  "stars": 7150,
+  "language": "Rust",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

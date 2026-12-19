@@ -1,0 +1,21 @@
+{
+  "name": "langchain4j",
+  "url": "https://github.com/langchain4j/langchain4j",
+  "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling...",
+  "category": "research-data",
+  "tags": [
+    "agentic-ai",
+    "agents",
+    "ai-agents",
+    "anthropic"
+  ],
+  "github": "https://github.com/langchain4j/langchain4j",
+  "license": "Apache-2.0",
+  "stars": 13528,
+  "language": "Java",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

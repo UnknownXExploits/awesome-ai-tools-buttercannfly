@@ -1,0 +1,21 @@
+{
+  "name": "Harness Sdk",
+  "url": "https://github.com/strands-agents/harness-sdk",
+  "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
+  "category": "open-source-apps",
+  "tags": [
+    "agent-framework",
+    "agentic",
+    "agentic-ai",
+    "agents"
+  ],
+  "github": "https://github.com/strands-agents/harness-sdk",
+  "license": "Apache-2.0",
+  "stars": 9527,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "H2o Llmstudio",
+  "url": "https://github.com/h2oai/h2o-llmstudio",
+  "description": "H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/",
+  "category": "design-ui-video",
+  "tags": [
+    "ai",
+    "chatbot",
+    "chatgpt",
+    "fedramp"
+  ],
+  "github": "https://github.com/h2oai/h2o-llmstudio",
+  "license": "Apache-2.0",
+  "stars": 5199,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Agent Squad",
+  "url": "https://github.com/2FastLabs/agent-squad",
+  "description": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
+  "category": "marketing-seo-growth",
+  "tags": [
+    "agentic-ai",
+    "agents",
+    "ai-agents",
+    "ai-agents-framework"
+  ],
+  "github": "https://github.com/2FastLabs/agent-squad",
+  "license": "Apache-2.0",
+  "stars": 7818,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

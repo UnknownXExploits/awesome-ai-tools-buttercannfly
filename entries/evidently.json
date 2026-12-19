@@ -1,0 +1,21 @@
+{
+  "name": "evidently",
+  "url": "https://github.com/evidentlyai/evidently",
+  "description": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.",
+  "category": "research-data",
+  "tags": [
+    "data-drift",
+    "data-quality",
+    "data-science",
+    "data-validation"
+  ],
+  "github": "https://github.com/evidentlyai/evidently",
+  "license": "Apache-2.0",
+  "stars": 8163,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-09-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

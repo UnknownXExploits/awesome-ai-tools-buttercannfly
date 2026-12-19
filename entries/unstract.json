@@ -1,0 +1,21 @@
+{
+  "name": "unstract",
+  "url": "https://github.com/Zipstack/unstract",
+  "description": "LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows",
+  "category": "research-data",
+  "tags": [
+    "ai-agents",
+    "data-engineering",
+    "document-ai",
+    "generative-ai"
+  ],
+  "github": "https://github.com/Zipstack/unstract",
+  "license": "AGPL-3.0",
+  "stars": 7516,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

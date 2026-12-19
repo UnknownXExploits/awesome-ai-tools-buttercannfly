@@ -1,0 +1,20 @@
+{
+  "name": "Hands On AI Engineering",
+  "url": "https://github.com/Sumanth077/Hands-On-AI-Engineering",
+  "description": "A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.",
+  "category": "research-data",
+  "tags": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "ai-engineering"
+  ],
+  "github": "https://github.com/Sumanth077/Hands-On-AI-Engineering",
+  "stars": 4247,
+  "language": "Python",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

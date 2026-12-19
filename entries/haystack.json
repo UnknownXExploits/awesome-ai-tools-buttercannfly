@@ -1,0 +1,21 @@
+{
+  "name": "haystack",
+  "url": "https://github.com/deepset-ai/haystack",
+  "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and...",
+  "category": "design-ui-video",
+  "tags": [
+    "agent-framework",
+    "agentic-ai",
+    "agentic-rag",
+    "agents"
+  ],
+  "github": "https://github.com/deepset-ai/haystack",
+  "license": "Apache-2.0",
+  "stars": 27271,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Coze Studio",
+  "url": "https://github.com/coze-dev/coze-studio",
+  "description": "An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.",
+  "category": "research-data",
+  "tags": [
+    "agent",
+    "agent-platform",
+    "ai-plugins",
+    "chatbot"
+  ],
+  "github": "https://github.com/coze-dev/coze-studio",
+  "license": "Apache-2.0",
+  "stars": 21862,
+  "language": "TypeScript",
+  "pushed_at": "2026-07-29",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

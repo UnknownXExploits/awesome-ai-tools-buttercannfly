@@ -1,0 +1,20 @@
+{
+  "name": "RAG Techniques",
+  "url": "https://github.com/NirDiamant/RAG_Techniques",
+  "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
+  "category": "research-data",
+  "tags": [
+    "agentic-rag",
+    "ai",
+    "embeddings",
+    "generative-ai"
+  ],
+  "github": "https://github.com/NirDiamant/RAG_Techniques",
+  "stars": 30781,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-11-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

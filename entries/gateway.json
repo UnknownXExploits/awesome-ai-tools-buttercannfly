@@ -1,0 +1,21 @@
+{
+  "name": "gateway",
+  "url": "https://github.com/Portkey-AI/gateway",
+  "description": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
+  "category": "open-source-apps",
+  "tags": [
+    "ai-gateway",
+    "gateway",
+    "generative-ai",
+    "hacktoberfest"
+  ],
+  "github": "https://github.com/Portkey-AI/gateway",
+  "license": "MIT",
+  "stars": 13527,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-20",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "airllm",
+  "url": "https://github.com/lyogavin/airllm",
+  "description": "AirLLM 2.8T LLM inference with single 4GB GPU",
+  "category": "open-source-apps",
+  "tags": [
+    "chinese-llm",
+    "chinese-nlp",
+    "finetune",
+    "generative-ai"
+  ],
+  "github": "https://github.com/lyogavin/airllm",
+  "license": "Apache-2.0",
+  "stars": 44474,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "RemoveWindowsAI",
+  "url": "https://github.com/zoicware/RemoveWindowsAI",
+  "description": "Force Remove Copilot, Recall and More in Windows 11",
+  "category": "other",
+  "tags": [
+    "ai",
+    "ai-blocker",
+    "anti-ai",
+    "bloatware"
+  ],
+  "github": "https://github.com/zoicware/RemoveWindowsAI",
+  "license": "MIT",
+  "stars": 13638,
+  "language": "PowerShell",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

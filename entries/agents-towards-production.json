@@ -1,0 +1,20 @@
+{
+  "name": "Agents Towards Production",
+  "url": "https://github.com/NirDiamant/agents-towards-production",
+  "description": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
+  "category": "research-data",
+  "tags": [
+    "agent",
+    "agent-framework",
+    "agentic-ai",
+    "agents"
+  ],
+  "github": "https://github.com/NirDiamant/agents-towards-production",
+  "stars": 22108,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-11-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

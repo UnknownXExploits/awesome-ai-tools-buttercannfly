@@ -1,0 +1,21 @@
+{
+  "name": "Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "category": "other",
+  "tags": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testi"
+  ],
+  "github": "https://github.com/BitterSecurity/Decepticon",
+  "license": "Apache-2.0",
+  "stars": 20204,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

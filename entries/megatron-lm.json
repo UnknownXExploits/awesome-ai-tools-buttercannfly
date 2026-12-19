@@ -1,0 +1,20 @@
+{
+  "name": "Megatron LM",
+  "url": "https://github.com/NVIDIA/Megatron-LM",
+  "description": "Framework for distributed pre-training and post-training of generative AI models.",
+  "category": "productivity-writing",
+  "tags": [
+    "distributed-training",
+    "generative-ai",
+    "large-language-models",
+    "mixture-of-experts"
+  ],
+  "github": "https://github.com/NVIDIA/Megatron-LM",
+  "stars": 18815,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

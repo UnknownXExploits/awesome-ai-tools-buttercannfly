@@ -1,0 +1,21 @@
+{
+  "name": "koog",
+  "url": "https://github.com/JetBrains/koog",
+  "description": "Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser...",
+  "category": "open-source-apps",
+  "tags": [
+    "agentframework",
+    "agentic-ai",
+    "agents",
+    "ai"
+  ],
+  "github": "https://github.com/JetBrains/koog",
+  "license": "Apache-2.0",
+  "stars": 4692,
+  "language": "Kotlin",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Mcp For Blender",
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+  "category": "design-ui-video",
+  "tags": [
+    "3d-modeling",
+    "ai",
+    "blender",
+    "blender-addon"
+  ],
+  "github": "https://github.com/ahujasid/mcp-for-blender",
+  "license": "GPL-3.0",
+  "stars": 39992,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

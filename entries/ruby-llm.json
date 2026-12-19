@@ -1,0 +1,21 @@
+{
+  "name": "Ruby Llm",
+  "url": "https://github.com/crmne/ruby_llm",
+  "description": "The Ruby AI framework.",
+  "category": "research-data",
+  "tags": [
+    "agent-framework",
+    "agentic-ai",
+    "agents",
+    "ai"
+  ],
+  "github": "https://github.com/crmne/ruby_llm",
+  "license": "MIT",
+  "stars": 4545,
+  "language": "Ruby",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

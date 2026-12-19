@@ -1,0 +1,20 @@
+{
+  "name": "dyad",
+  "url": "https://github.com/dyad-sh/dyad",
+  "description": "Local, open-source AI app builder for power users v0 / Lovable / Replit / Bolt alternative Star if you like it!",
+  "category": "marketing-seo-growth",
+  "tags": [
+    "ai-app-builder",
+    "anthropic",
+    "artificial-intelligence",
+    "bolt"
+  ],
+  "github": "https://github.com/dyad-sh/dyad",
+  "stars": 22619,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

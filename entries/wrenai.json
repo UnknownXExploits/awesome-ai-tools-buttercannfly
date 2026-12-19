@@ -1,0 +1,20 @@
+{
+  "name": "WrenAI",
+  "url": "https://github.com/Canner/WrenAI",
+  "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as...",
+  "category": "research-data",
+  "tags": [
+    "ai-agents",
+    "bigquery",
+    "business-intelligence",
+    "charts"
+  ],
+  "github": "https://github.com/Canner/WrenAI",
+  "stars": 18589,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "hypit",
+  "url": "https://github.com/hypit-ai/hypit",
+  "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+  "category": "design-ui-video",
+  "tags": [
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-video"
+  ],
+  "github": "https://github.com/hypit-ai/hypit",
+  "stars": 33124,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

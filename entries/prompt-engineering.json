@@ -1,0 +1,20 @@
+{
+  "name": "Prompt Engineering",
+  "url": "https://github.com/NirDiamant/Prompt_Engineering",
+  "description": "22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamental concepts to advanced strategies for leveraging LLMs.",
+  "category": "research-data",
+  "tags": [
+    "ai",
+    "chain-of-thought",
+    "chatgpt",
+    "claude"
+  ],
+  "github": "https://github.com/NirDiamant/Prompt_Engineering",
+  "stars": 7957,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-10-31",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

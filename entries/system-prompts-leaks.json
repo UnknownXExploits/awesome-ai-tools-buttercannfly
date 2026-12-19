@@ -1,0 +1,21 @@
+{
+  "name": "System Prompts Leaks",
+  "url": "https://github.com/asgeirtj/system_prompts_leaks",
+  "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI...",
+  "category": "automation-workflows",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-prompts",
+    "anthropic"
+  ],
+  "github": "https://github.com/asgeirtj/system_prompts_leaks",
+  "license": "CC0-1.0",
+  "stars": 74887,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

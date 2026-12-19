@@ -1,0 +1,21 @@
+{
+  "name": "AutoSwarm Shadow Adapter",
+  "url": "https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter",
+  "description": "Zero-modification Human-in-the-Loop adapter for OpenOPC's agentic DAG runtime.",
+  "category": "automation-workflows",
+  "tags": [
+    "agentic-ai",
+    "agentic-workflow",
+    "ai-employee",
+    "ai-native"
+  ],
+  "github": "https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter",
+  "license": "MIT",
+  "stars": 5129,
+  "language": "Python",
+  "pushed_at": "2026-11-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

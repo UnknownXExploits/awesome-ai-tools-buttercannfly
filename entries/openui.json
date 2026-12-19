@@ -1,0 +1,21 @@
+{
+  "name": "openui",
+  "url": "https://github.com/wandb/openui",
+  "description": "OpenUI let's you describe UI using your imagination, then see it rendered live.",
+  "category": "design-ui-video",
+  "tags": [
+    "ai",
+    "generative-ai",
+    "html-css-javascript",
+    "tailwindcss"
+  ],
+  "github": "https://github.com/wandb/openui",
+  "license": "Apache-2.0",
+  "stars": 23036,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-05",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

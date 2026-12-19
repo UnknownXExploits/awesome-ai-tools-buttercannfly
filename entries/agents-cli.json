@@ -1,0 +1,21 @@
+{
+  "name": "Agents Cli",
+  "url": "https://github.com/google/agents-cli",
+  "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
+  "category": "open-source-apps",
+  "tags": [
+    "adk",
+    "agent-development-kit",
+    "agents",
+    "coding-agent"
+  ],
+  "github": "https://github.com/google/agents-cli",
+  "license": "Apache-2.0",
+  "stars": 6610,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

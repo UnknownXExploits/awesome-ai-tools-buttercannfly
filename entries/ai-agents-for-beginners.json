@@ -1,0 +1,21 @@
+{
+  "name": "Ai Agents For Beginners",
+  "url": "https://github.com/microsoft/ai-agents-for-beginners",
+  "description": "18 Lessons to Get Started Building AI Agents",
+  "category": "research-data",
+  "tags": [
+    "agentic-ai",
+    "agentic-framework",
+    "agentic-rag",
+    "ai-agents"
+  ],
+  "github": "https://github.com/microsoft/ai-agents-for-beginners",
+  "license": "MIT",
+  "stars": 83525,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

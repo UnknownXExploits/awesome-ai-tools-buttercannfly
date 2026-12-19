@@ -1,0 +1,21 @@
+{
+  "name": "rig",
+  "url": "https://github.com/0xPlaygrounds/rig",
+  "description": "️ Build modular and scalable LLM Applications in Rust",
+  "category": "automation-workflows",
+  "tags": [
+    "agent",
+    "ai",
+    "artificial-intelligence",
+    "automation"
+  ],
+  "github": "https://github.com/0xPlaygrounds/rig",
+  "license": "MIT",
+  "stars": 9491,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

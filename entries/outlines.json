@@ -1,0 +1,21 @@
+{
+  "name": "outlines",
+  "url": "https://github.com/dottxt-ai/outlines",
+  "description": "Structured Outputs",
+  "category": "other",
+  "tags": [
+    "cfg",
+    "generative-ai",
+    "json",
+    "llms"
+  ],
+  "github": "https://github.com/dottxt-ai/outlines",
+  "license": "Apache-2.0",
+  "stars": 16060,
+  "language": "Python",
+  "pushed_at": "2026-12-01",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

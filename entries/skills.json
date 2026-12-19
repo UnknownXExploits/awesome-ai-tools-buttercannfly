@@ -1,0 +1,21 @@
+{
+  "name": "skills",
+  "url": "https://github.com/scenario-labs/skills",
+  "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that...",
+  "category": "design-ui-video",
+  "tags": [
+    "3d-models",
+    "agent-skills",
+    "ai-agents",
+    "ai-art"
+  ],
+  "github": "https://github.com/scenario-labs/skills",
+  "license": "MIT",
+  "stars": 5160,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

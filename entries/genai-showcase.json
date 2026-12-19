@@ -1,0 +1,21 @@
+{
+  "name": "GenAI Showcase",
+  "url": "https://github.com/mongodb-developer/GenAI-Showcase",
+  "description": "MongoDB's Generative AI Showcase: an exhaustive collection of examples and sample applications covering Retrieval-Augmented Generation (RAG), AI agents, and industry-specific use cases.",
+  "category": "research-data",
+  "tags": [
+    "agents",
+    "artificial-intelligence",
+    "atlas",
+    "generative-ai"
+  ],
+  "github": "https://github.com/mongodb-developer/GenAI-Showcase",
+  "license": "MIT",
+  "stars": 4266,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-11-20",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

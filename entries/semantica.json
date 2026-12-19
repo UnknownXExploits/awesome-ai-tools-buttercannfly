@@ -1,0 +1,21 @@
+{
+  "name": "semantica",
+  "url": "https://github.com/semantica-agi/semantica",
+  "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
+  "category": "research-data",
+  "tags": [
+    "ai",
+    "ai-governance",
+    "ai-infrastructure",
+    "artificial-intelligence"
+  ],
+  "github": "https://github.com/semantica-agi/semantica",
+  "license": "MIT",
+  "stars": 15125,
+  "language": "Python",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "repomix",
+  "url": "https://github.com/yamadashy/repomix",
+  "description": "Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT,...",
+  "category": "automation-workflows",
+  "tags": [
+    "ai",
+    "anthropic",
+    "artificial-intelligence",
+    "chatbot"
+  ],
+  "github": "https://github.com/yamadashy/repomix",
+  "license": "MIT",
+  "stars": 30013,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Stickman Video Director",
+  "url": "https://github.com/doorlessai/stickman-video-director",
+  "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+  "category": "design-ui-video",
+  "tags": [
+    "agent-skills",
+    "ai-animation-generator",
+    "ai-video-production",
+    "animation"
+  ],
+  "github": "https://github.com/doorlessai/stickman-video-director",
+  "license": "MIT",
+  "stars": 12624,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

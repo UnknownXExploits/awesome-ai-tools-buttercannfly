@@ -1,0 +1,21 @@
+{
+  "name": "Open Generative AI",
+  "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+  "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+  "category": "design-ui-video",
+  "tags": [
+    "ai-image-generation",
+    "ai-video-generation",
+    "fal-ai-alternative",
+    "generative-ai"
+  ],
+  "github": "https://github.com/Anil-matcha/Open-Generative-AI",
+  "license": "MIT",
+  "stars": 39408,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

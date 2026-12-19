@@ -1,0 +1,21 @@
+{
+  "name": "openvino",
+  "url": "https://github.com/openvinotoolkit/openvino",
+  "description": "OpenVINO is an open source toolkit for optimizing and deploying AI inference",
+  "category": "design-ui-video",
+  "tags": [
+    "ai",
+    "computer-vision",
+    "deep-learning",
+    "deploy-ai"
+  ],
+  "github": "https://github.com/openvinotoolkit/openvino",
+  "license": "Apache-2.0",
+  "stars": 13899,
+  "language": "C++",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

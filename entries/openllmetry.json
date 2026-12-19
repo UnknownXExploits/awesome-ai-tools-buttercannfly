@@ -1,0 +1,21 @@
+{
+  "name": "openllmetry",
+  "url": "https://github.com/traceloop/openllmetry",
+  "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+  "category": "research-data",
+  "tags": [
+    "artifical-intelligence",
+    "datascience",
+    "generative-ai",
+    "good-first-issue"
+  ],
+  "github": "https://github.com/traceloop/openllmetry",
+  "license": "Apache-2.0",
+  "stars": 7588,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Krita Ai Diffusion",
+  "url": "https://github.com/Acly/krita-ai-diffusion",
+  "description": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
+  "category": "design-ui-video",
+  "tags": [
+    "generative-ai",
+    "krita-plugin",
+    "stable-diffusion"
+  ],
+  "github": "https://github.com/Acly/krita-ai-diffusion",
+  "license": "GPL-3.0",
+  "stars": 11058,
+  "language": "Python",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

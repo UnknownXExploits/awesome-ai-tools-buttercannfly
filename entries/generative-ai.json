@@ -1,0 +1,21 @@
+{
+  "name": "Generative Ai",
+  "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+  "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
+  "category": "research-data",
+  "tags": [
+    "agents",
+    "gcp",
+    "gemini",
+    "gemini-api"
+  ],
+  "github": "https://github.com/GoogleCloudPlatform/generative-ai",
+  "license": "Apache-2.0",
+  "stars": 18146,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

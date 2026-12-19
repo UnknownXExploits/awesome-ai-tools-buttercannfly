@@ -1,0 +1,21 @@
+{
+  "name": "langflow",
+  "url": "https://github.com/langflow-ai/langflow",
+  "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+  "category": "automation-workflows",
+  "tags": [
+    "agents",
+    "chatgpt",
+    "generative-ai",
+    "large-language-models"
+  ],
+  "github": "https://github.com/langflow-ai/langflow",
+  "license": "MIT",
+  "stars": 157385,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

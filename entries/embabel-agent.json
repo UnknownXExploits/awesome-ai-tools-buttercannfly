@@ -1,0 +1,21 @@
+{
+  "name": "Embabel Agent",
+  "url": "https://github.com/embabel/embabel-agent",
+  "description": "Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/",
+  "category": "other",
+  "tags": [
+    "agent",
+    "agentic-ai",
+    "agents",
+    "ai"
+  ],
+  "github": "https://github.com/embabel/embabel-agent",
+  "license": "Apache-2.0",
+  "stars": 4589,
+  "language": "Kotlin",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
