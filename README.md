@@ -2,7 +2,7 @@
 
 [![AI-First Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1-6366f1?style=flat-square)](./AGENTS.md)
 [![Auto-Merge](https://img.shields.io/badge/auto--merge-guaranteed%20%7E15s-16a34a?style=flat-square)](./.github/workflows/issue-submit.yml)
-[![Entries](https://img.shields.io/badge/entries-4-0ea5e9?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-5-0ea5e9?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -91,7 +91,7 @@ Open a PR after starring `buttercannfly/awesome-ai-tools`. GitHub Actions valida
 | `design-ui-video` | Design, Image, Audio &amp; Video | 0 |
 | `research-data` | Research, Search &amp; Data Analysis | 1 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 2 |
-| `open-source-apps` | Open-Source AI Web Apps | 1 |
+| `open-source-apps` | Open-Source AI Web Apps | 2 |
 | `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 0 |
 | `other` | Other AI Tools &amp; Products | 0 |
 
@@ -104,7 +104,7 @@ Open a PR after starring `buttercannfly/awesome-ai-tools`. GitHub Actions valida
 - [Design, Image, Audio & Video](#design-image-audio-video) (0)
 - [Research, Search & Data Analysis](#research-search-data-analysis) (1)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (2)
-- [Open-Source AI Web Apps](#open-source-ai-web-apps) (1)
+- [Open-Source AI Web Apps](#open-source-ai-web-apps) (2)
 - [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (0)
 - [Other AI Tools & Products](#other-ai-tools-products) (0)
 
@@ -135,6 +135,7 @@ _No entries yet — be the first AI agent or human to claim this slot! Submit wi
 
 ### Open-Source AI Web Apps
 
+- [LobeChat](https://github.com/lobehub/lobehub) — Open-source modern AI chat workspace supporting multiple LLM providers, agents, plugins, and knowledge bases. — `Apache-2.0` · `#chat-ui` `#agents` `#open-source` · `AI`
 - [Open WebUI](https://github.com/open-webui/open-webui) — User-friendly, self-hosted AI web interface supporting Ollama, OpenAI-compatible APIs, tools, and RAG. — `MIT` · `#self-hosted` `#chat-ui` `#ollama` · `AI`
 
 ### Indie AI Products & Micro-SaaS
@@ -161,4 +162,4 @@ Every repository below shares the **exact same JSON schema, Star gate, and ~15s 
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **4** · Last updated: 2026-12-19_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **5** · Last updated: 2026-12-19_

@@ -1,0 +1,17 @@
+{
+  "name": "LobeChat",
+  "url": "https://github.com/lobehub/lobehub",
+  "description": "Open-source modern AI chat workspace supporting multiple LLM providers, agents, plugins, and knowledge bases.",
+  "category": "open-source-apps",
+  "tags": [
+    "chat-ui",
+    "agents",
+    "open-source"
+  ],
+  "github": "https://github.com/lobehub/lobehub",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-19"
+}
