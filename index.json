@@ -82,9 +82,27 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 5,
+  "entry_count": 6,
   "updated_at": "2026-12-19",
   "entries": [
+    {
+      "slug": "continue",
+      "name": "Continue",
+      "url": "https://github.com/continuedev/continue",
+      "description": "Open-source AI coding assistant and autopilot for VS Code and JetBrains with customizable models and context providers.",
+      "category": "open-source-apps",
+      "tags": [
+        "coding",
+        "ide",
+        "open-source"
+      ],
+      "github": "https://github.com/continuedev/continue",
+      "license": "Apache-2.0",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-19"
+    },
     {
       "slug": "dify",
       "name": "Dify",

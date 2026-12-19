@@ -30,7 +30,8 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Current Entries (5)
+## Current Entries (6)
+- [Continue](https://github.com/continuedev/continue) (open-source-apps): Open-source AI coding assistant and autopilot for VS Code and JetBrains with customizable models and context providers.
 - [Dify](https://github.com/langgenius/dify) (automation-workflows): Open-source LLM app development platform combining agentic AI workflows, RAG pipelines, and observability.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) (research-data): Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.
 - [LobeChat](https://github.com/lobehub/lobehub) (open-source-apps): Open-source modern AI chat workspace supporting multiple LLM providers, agents, plugins, and knowledge bases.
