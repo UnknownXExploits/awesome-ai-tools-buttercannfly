@@ -1,0 +1,18 @@
+{
+  "name": "SealedIn",
+  "url": "https://sealedin.ai/",
+  "description": "Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid.",
+  "category": "other",
+  "tags": [
+    "privacy",
+    "ai-router",
+    "mcp",
+    "uncensored",
+    "abliterated"
+  ],
+  "affiliation": true,
+  "submitted_by": "yochabar",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-20"
+}
