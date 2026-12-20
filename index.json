@@ -2,7 +2,7 @@
   "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-ai-tools",
   "title": "Awesome AI Tools",
-  "tagline": "Curated directory of AI tools, open-source LLM apps, workflow automation, and indie products with automated CI quality checks and fast auto-merge.",
+  "tagline": "AI-first curated directory of AI tools, open-source LLM apps, workflow automation, and indie products — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "web_url": "https://buttercannfly.github.io/awesome/ai-tools/",
   "admission_policy": {
     "automated_quality_checks": true,
