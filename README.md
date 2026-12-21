@@ -12,6 +12,8 @@
 
 > **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/).
 
+> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
+
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
 **Catalog Health:** **92** live-verified entries · **89** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
@@ -67,6 +69,18 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
 2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+
+---
+
+## 🆕 Recently Added
+
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★56` · `Go` · `MIT` · `#ai-gateway` `#self-hosted` `#openai` · `2026-12-21`
+- [AI K-Stock Data](https://aikstockdata.com/) — Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes. — `★6` · `JavaScript` · `MIT` · [GitHub](https://github.com/na77tech-creator/aikstockdata) · `#mcp` `#finance` `#korean-stocks` · `2026-12-21`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — 16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#health` `#calculators` `#mcp` · `2026-12-21`
+- [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp` · `2026-12-21`
+- [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. · `2026-12-21`
+- [SealedIn](https://sealedin.ai/) — Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid. — `#privacy` `#ai-router` `#mcp` · `2026-12-20`
+- [Beiluo API / 北洛API](https://beiluoxi.xyz/) — Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance. — `#api` `#developer-tools` `#llm` · `2026-12-19`
 
 ---
 
@@ -220,9 +234,9 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 ---
 
-## 🏷️ Listed Badge
+## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
 
-If your project is listed in this directory, feel free to add this optional badge to your `README.md`:
+If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/):
 
 [![Listed in Awesome AI Tools](https://img.shields.io/badge/Listed_in-Awesome_AI_Tools-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-tools/)
 
