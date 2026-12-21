@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-89-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-90-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **89** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **90** live-verified entries · **87** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -79,7 +79,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | `design-ui-video` | Design, Image, Audio &amp; Video | 25 |
 | `research-data` | Research, Search &amp; Data Analysis | 29 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 10 |
-| `open-source-apps` | Open-Source AI Web Apps | 9 |
+| `open-source-apps` | Open-Source AI Web Apps | 10 |
 | `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 1 |
 | `other` | Other AI Tools &amp; Products | 8 |
 
@@ -92,7 +92,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [Design, Image, Audio & Video](#design-image-audio-video) (25)
 - [Research, Search & Data Analysis](#research-search-data-analysis) (29)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (10)
-- [Open-Source AI Web Apps](#open-source-ai-web-apps) (9)
+- [Open-Source AI Web Apps](#open-source-ai-web-apps) (10)
 - [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (1)
 - [Other AI Tools & Products](#other-ai-tools-products) (8)
 
@@ -199,6 +199,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) — NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications. — `★7.7k` · `Python` · `#agents` `#generative-ai` `#guardrails`
 - [Agents Cli](https://github.com/google/agents-cli) — The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud. — `★6.6k` · `Python` · `Apache-2.0` · `#adk` `#agent-development-kit` `#agents`
 - [koog](https://github.com/JetBrains/koog) — Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser... — `★4.7k` · `Kotlin` · `Apache-2.0` · `#agentframework` `#agentic-ai` `#agents`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★56` · `Go` · `MIT` · `#ai-gateway` `#self-hosted` `#openai`
 
 ### Indie AI Products & Micro-SaaS
 
@@ -242,4 +243,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **89** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **90** · Updated: 2026-12-21_

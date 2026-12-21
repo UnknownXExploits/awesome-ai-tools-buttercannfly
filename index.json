@@ -84,7 +84,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 89,
+  "entry_count": 90,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -1927,6 +1927,27 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "ai-panel",
+      "name": "ai-panel",
+      "url": "https://github.com/ai-dashboad/ai-panel",
+      "description": "MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.",
+      "category": "open-source-apps",
+      "tags": [
+        "ai-gateway",
+        "self-hosted",
+        "openai",
+        "go"
+      ],
+      "github": "https://github.com/ai-dashboad/ai-panel",
+      "license": "MIT",
+      "submitted_by": "charliewwdev",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-19",
+      "stars": 56,
+      "language": "Go"
     },
     {
       "slug": "ai-k-stock-data",
