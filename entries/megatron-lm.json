@@ -10,9 +10,9 @@
     "mixture-of-experts"
   ],
   "github": "https://github.com/NVIDIA/Megatron-LM",
-  "stars": 18815,
+  "stars": 18839,
   "language": "Python",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
