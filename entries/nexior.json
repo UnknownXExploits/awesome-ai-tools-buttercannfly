@@ -1,0 +1,17 @@
+{
+  "name": "Nexior",
+  "url": "https://github.com/AceDataCloud/Nexior",
+  "description": "Self-hostable web and desktop workspace for reference-image editing and video drafts. The MIT-licensed app uses an Ace Data Cloud API key for metered media generation.",
+  "category": "open-source-apps",
+  "tags": [
+    "self-hosted",
+    "image-editing",
+    "video",
+    "docker"
+  ],
+  "github": "https://github.com/AceDataCloud/Nexior",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
