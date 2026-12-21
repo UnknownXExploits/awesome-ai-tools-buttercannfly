@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 93,
+  "entry_count": 94,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -2042,6 +2042,25 @@
       "stars": 1,
       "language": "Python",
       "license": "MIT"
+    },
+    {
+      "slug": "adspy",
+      "name": "Adspy",
+      "url": "https://www.adspy.sh",
+      "description": "Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand's public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "advertising",
+        "ad-research",
+        "mcp",
+        "meta-ads",
+        "google-ads"
+      ],
+      "affiliation": true,
+      "submitted_by": "gaultier-1337",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-21"
     },
     {
       "slug": "beiluo-api-api",

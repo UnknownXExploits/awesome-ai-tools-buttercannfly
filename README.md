@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-93-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-94-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **93** live-verified entries · **90** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **94** live-verified entries · **90** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -79,9 +79,9 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [AI K-Stock Data](https://aikstockdata.com/) — Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes. — `★6` · `JavaScript` · `MIT` · [GitHub](https://github.com/na77tech-creator/aikstockdata) · `#mcp` `#finance` `#korean-stocks` · `2026-12-21`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — 16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#health` `#calculators` `#mcp` · `2026-12-21`
 - [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp` · `2026-12-21`
+- [Adspy](https://www.adspy.sh/) — Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand's public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS. — `#advertising` `#ad-research` `#mcp` · `2026-12-21`
 - [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. · `2026-12-21`
 - [SealedIn](https://sealedin.ai/) — Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid. — `#privacy` `#ai-router` `#mcp` · `2026-12-20`
-- [Beiluo API / 北洛API](https://beiluoxi.xyz/) — Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance. — `#api` `#developer-tools` `#llm` · `2026-12-19`
 
 ---
 
@@ -90,7 +90,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | Category ID | Title | Entries |
 | --- | --- | ---: |
 | `productivity-writing` | Productivity, Notes &amp; Writing | 5 |
-| `marketing-seo-growth` | Marketing, SEO &amp; Growth | 2 |
+| `marketing-seo-growth` | Marketing, SEO &amp; Growth | 3 |
 | `design-ui-video` | Design, Image, Audio &amp; Video | 25 |
 | `research-data` | Research, Search &amp; Data Analysis | 30 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 11 |
@@ -103,7 +103,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 ## 📑 Contents
 
 - [Productivity, Notes & Writing](#productivity-notes-writing) (5)
-- [Marketing, SEO & Growth](#marketing-seo-growth) (2)
+- [Marketing, SEO & Growth](#marketing-seo-growth) (3)
 - [Design, Image, Audio & Video](#design-image-audio-video) (25)
 - [Research, Search & Data Analysis](#research-search-data-analysis) (30)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (11)
@@ -129,6 +129,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 - [dyad](https://github.com/dyad-sh/dyad) — Local, open-source AI app builder for power users v0 / Lovable / Replit / Bolt alternative Star if you like it! — `★22.6k` · `TypeScript` · `#ai-app-builder` `#anthropic` `#artificial-intelligence`
 - [Agent Squad](https://github.com/2FastLabs/agent-squad) — Flexible and powerful framework for managing multiple AI agents and handling complex conversations — `★7.8k` · `Python` · `Apache-2.0` · `#agentic-ai` `#agents` `#ai-agents`
+- [Adspy](https://www.adspy.sh/) — Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand's public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS. — `#advertising` `#ad-research` `#mcp`
 
 ### Design, Image, Audio & Video
 
@@ -261,4 +262,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **93** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **94** · Updated: 2026-12-21_
