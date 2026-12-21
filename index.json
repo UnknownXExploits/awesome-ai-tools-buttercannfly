@@ -84,7 +84,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 91,
+  "entry_count": 92,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -1972,6 +1972,29 @@
       "pushed_at": "2026-12-20",
       "stars": 6,
       "language": "JavaScript"
+    },
+    {
+      "slug": "health-vietnam",
+      "name": "Health Vietnam",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "description": "16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp).",
+      "category": "research-data",
+      "tags": [
+        "health",
+        "calculators",
+        "mcp",
+        "openapi",
+        "multilingual"
+      ],
+      "github": "https://github.com/healthvietnam/healthvietnam.com",
+      "license": "CC-BY-4.0",
+      "affiliation": true,
+      "submitted_by": "pluginmd",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-21",
+      "stars": 6
     },
     {
       "slug": "virtual-ai-factory",
