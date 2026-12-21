@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 92,
+  "entry_count": 93,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -1928,6 +1928,29 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "nexior",
+      "name": "Nexior",
+      "url": "https://github.com/AceDataCloud/Nexior",
+      "description": "Self-hostable web and desktop workspace for reference-image editing and video drafts. The MIT-licensed app uses an Ace Data Cloud API key for metered media generation.",
+      "category": "open-source-apps",
+      "tags": [
+        "self-hosted",
+        "image-editing",
+        "video",
+        "docker"
+      ],
+      "github": "https://github.com/AceDataCloud/Nexior",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "acedatacloud-dev",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-21",
+      "stars": 404,
+      "language": "Vue"
     },
     {
       "slug": "ai-panel",
