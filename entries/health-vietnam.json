@@ -1,0 +1,18 @@
+{
+  "name": "Health Vietnam",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "description": "16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp).",
+  "category": "research-data",
+  "tags": [
+    "health",
+    "calculators",
+    "mcp",
+    "openapi",
+    "multilingual"
+  ],
+  "github": "https://github.com/healthvietnam/healthvietnam.com",
+  "license": "CC-BY-4.0",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
