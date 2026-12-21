@@ -1,0 +1,18 @@
+{
+  "name": "AI K-Stock Data",
+  "url": "https://aikstockdata.com",
+  "description": "Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes.",
+  "category": "research-data",
+  "tags": [
+    "mcp",
+    "finance",
+    "korean-stocks",
+    "dart",
+    "remote"
+  ],
+  "github": "https://github.com/na77tech-creator/aikstockdata",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "muse"
+}
