@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-88-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-89-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **88** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **89** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -76,7 +76,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | --- | --- | ---: |
 | `productivity-writing` | Productivity, Notes &amp; Writing | 5 |
 | `marketing-seo-growth` | Marketing, SEO &amp; Growth | 2 |
-| `design-ui-video` | Design, Image, Audio &amp; Video | 24 |
+| `design-ui-video` | Design, Image, Audio &amp; Video | 25 |
 | `research-data` | Research, Search &amp; Data Analysis | 29 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 10 |
 | `open-source-apps` | Open-Source AI Web Apps | 9 |
@@ -89,7 +89,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 - [Productivity, Notes & Writing](#productivity-notes-writing) (5)
 - [Marketing, SEO & Growth](#marketing-seo-growth) (2)
-- [Design, Image, Audio & Video](#design-image-audio-video) (24)
+- [Design, Image, Audio & Video](#design-image-audio-video) (25)
 - [Research, Search & Data Analysis](#research-search-data-analysis) (29)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (10)
 - [Open-Source AI Web Apps](#open-source-ai-web-apps) (9)
@@ -141,6 +141,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [pollinations](https://github.com/pollinations/pollinations) — Your Friendly Open-Source Gen-AI Platform — `★5.4k` · `TypeScript` · `MIT` · `#ai-agents` `#ai-api` `#generative-ai`
 - [H2o Llmstudio](https://github.com/h2oai/h2o-llmstudio) — H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/ — `★5.2k` · `Python` · `Apache-2.0` · `#ai` `#chatbot` `#chatgpt`
 - [skills](https://github.com/scenario-labs/skills) — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that... — `★5.2k` · `Python` · `MIT` · `#3d-models` `#agent-skills` `#ai-agents`
+- [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Research, Search & Data Analysis
 
@@ -241,4 +242,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **88** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **89** · Updated: 2026-12-21_
