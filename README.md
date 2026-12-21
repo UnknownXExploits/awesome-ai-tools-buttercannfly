@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-87-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-88-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **87** live-verified entries · **85** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **88** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -85,7 +85,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | `productivity-writing` | Productivity, Notes &amp; Writing | 5 |
 | `marketing-seo-growth` | Marketing, SEO &amp; Growth | 2 |
 | `design-ui-video` | Design, Image, Audio &amp; Video | 24 |
-| `research-data` | Research, Search &amp; Data Analysis | 28 |
+| `research-data` | Research, Search &amp; Data Analysis | 29 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 10 |
 | `open-source-apps` | Open-Source AI Web Apps | 9 |
 | `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 1 |
@@ -98,7 +98,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [Productivity, Notes & Writing](#productivity-notes-writing) (5)
 - [Marketing, SEO & Growth](#marketing-seo-growth) (2)
 - [Design, Image, Audio & Video](#design-image-audio-video) (24)
-- [Research, Search & Data Analysis](#research-search-data-analysis) (28)
+- [Research, Search & Data Analysis](#research-search-data-analysis) (29)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (10)
 - [Open-Source AI Web Apps](#open-source-ai-web-apps) (9)
 - [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (1)
@@ -180,6 +180,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [Agentic Rag For Dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies) — A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes. — `★4.4k` · `Jupyter Notebook` · `MIT` · `#agent` `#agentic-ai` `#agentic-rag`
 - [GenAI Showcase](https://github.com/mongodb-developer/GenAI-Showcase) — MongoDB's Generative AI Showcase: an exhaustive collection of examples and sample applications covering Retrieval-Augmented Generation (RAG), AI agents, and industry-specific use cases. — `★4.3k` · `Jupyter Notebook` · `MIT` · `#agents` `#artificial-intelligence` `#atlas`
 - [Hands On AI Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering) — A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases. — `★4.2k` · `Python` · `#agents` `#ai` `#ai-agents`
+- [AI K-Stock Data](https://aikstockdata.com/) — Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes. — `★6` · `JavaScript` · `MIT` · [GitHub](https://github.com/na77tech-creator/aikstockdata) · `#mcp` `#finance` `#korean-stocks`
 
 ### Workflow Automation & No-Code
 
@@ -248,4 +249,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **87** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **88** · Updated: 2026-12-21_

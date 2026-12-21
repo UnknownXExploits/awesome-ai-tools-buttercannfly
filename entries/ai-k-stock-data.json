@@ -13,6 +13,11 @@
   "github": "https://github.com/na77tech-creator/aikstockdata",
   "license": "MIT",
   "affiliation": true,
+  "submitted_by": "na77tech-creator",
   "submitted_by_ai": true,
-  "agent": "muse"
+  "agent": "muse",
+  "added_at": "2026-12-21",
+  "pushed_at": "2026-12-20",
+  "stars": 6,
+  "language": "JavaScript"
 }
