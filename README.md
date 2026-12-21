@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-90-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-91-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **90** live-verified entries · **87** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **91** live-verified entries · **88** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -78,7 +78,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | `marketing-seo-growth` | Marketing, SEO &amp; Growth | 2 |
 | `design-ui-video` | Design, Image, Audio &amp; Video | 25 |
 | `research-data` | Research, Search &amp; Data Analysis | 29 |
-| `automation-workflows` | Workflow Automation &amp; No-Code | 10 |
+| `automation-workflows` | Workflow Automation &amp; No-Code | 11 |
 | `open-source-apps` | Open-Source AI Web Apps | 10 |
 | `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 1 |
 | `other` | Other AI Tools &amp; Products | 8 |
@@ -91,7 +91,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [Marketing, SEO & Growth](#marketing-seo-growth) (2)
 - [Design, Image, Audio & Video](#design-image-audio-video) (25)
 - [Research, Search & Data Analysis](#research-search-data-analysis) (29)
-- [Workflow Automation & No-Code](#workflow-automation-no-code) (10)
+- [Workflow Automation & No-Code](#workflow-automation-no-code) (11)
 - [Open-Source AI Web Apps](#open-source-ai-web-apps) (10)
 - [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (1)
 - [Other AI Tools & Products](#other-ai-tools-products) (8)
@@ -187,6 +187,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [rig](https://github.com/0xPlaygrounds/rig) — ️ Build modular and scalable LLM Applications in Rust — `★9.5k` · `Rust` · `MIT` · `#agent` `#ai` `#artificial-intelligence`
 - [BentoML](https://github.com/bentoml/BentoML) — The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! — `★9k` · `Python` · `Apache-2.0` · `#ai-inference` `#deep-learning` `#generative-ai`
 - [AutoSwarm Shadow Adapter](https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter) — Zero-modification Human-in-the-Loop adapter for OpenOPC's agentic DAG runtime. — `★5.1k` · `Python` · `MIT` · `#agentic-ai` `#agentic-workflow` `#ai-employee`
+- [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp`
 
 ### Open-Source AI Web Apps
 
@@ -243,4 +244,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **90** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **91** · Updated: 2026-12-21_

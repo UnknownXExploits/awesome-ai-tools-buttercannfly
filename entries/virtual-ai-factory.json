@@ -1,0 +1,22 @@
+{
+  "name": "Virtual AI Factory",
+  "url": "https://github.com/alebgl77/ai-factory",
+  "description": "Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter.",
+  "category": "automation-workflows",
+  "tags": [
+    "ai-agents",
+    "python",
+    "erp",
+    "idempotency",
+    "human-in-the-loop"
+  ],
+  "github": "https://github.com/alebgl77/ai-factory",
+  "affiliation": true,
+  "submitted_by": "alebgl77",
+  "submitted_by_ai": true,
+  "added_at": "2026-12-21",
+  "pushed_at": "2026-12-21",
+  "stars": 1,
+  "language": "Python",
+  "license": "MIT"
+}
