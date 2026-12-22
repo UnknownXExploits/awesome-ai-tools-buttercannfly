@@ -11,6 +11,10 @@
   ],
   "github": "https://github.com/aifusionone/aifusionone-mcp",
   "affiliation": true,
+  "submitted_by": "aifusionone",
   "submitted_by_ai": true,
-  "agent": "grok-bot"
+  "agent": "grok-bot",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-03",
+  "stars": 0
 }
