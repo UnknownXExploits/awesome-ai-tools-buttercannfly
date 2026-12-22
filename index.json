@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 104,
+  "entry_count": 105,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2196,6 +2196,23 @@
       "submitted_by": "parlorsky",
       "submitted_by_ai": true,
       "agent": "codex",
+      "added_at": "2026-12-22"
+    },
+    {
+      "slug": "allaitools-app",
+      "name": "AllAITools.app",
+      "url": "https://allaitools.app/",
+      "description": "Source-verified directory of 107 AI tools across 18 categories with side-by-side pricing comparison, browser-local AI stacks, and Markdown endpoints.",
+      "category": "research-data",
+      "tags": [
+        "ai-directory",
+        "ai-tools",
+        "comparison",
+        "markdown"
+      ],
+      "submitted_by": "Alexlovereading",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
       "added_at": "2026-12-22"
     },
     {
