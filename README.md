@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-102-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-103-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **102** live-verified entries · **92** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **103** live-verified entries · **93** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -76,12 +76,12 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 - [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver. — `★2` · `Rust` · `MIT` · `#claude` `#cli` `#rust` · `2026-12-22`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/) — Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. — `★0` · [GitHub](https://github.com/TEA-Core/mooncatcherwire-mcp) · `#crypto` `#news` `#mcp` · `2026-12-22`
+- [Veselo AI](https://veselo.ai/) — Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#multimodal` `#ai-api` `#mcp` · `2026-12-22`
 - [60db](https://60db.ai/) — Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits. — `#text-to-speech` `#speech-to-text` `#voice-cloning` · `2026-12-22`
 - [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `#ai-tutor` `#self-study` `#education` · `2026-12-22`
 - [FirstSales](https://firstsales.io/) — AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. — `#sales` `#cold-email` `#outreach` · `2026-12-22`
 - [Pixmint](https://pixmint.ai/image-to-image) — Use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. Sign-in and credits are required. — `#photo-editing` `#image-to-image` `#design` · `2026-12-22`
 - [PTALK](https://en.ptalkai.com/) — AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#ai-hardware` `#voice-ai` `#translator` · `2026-12-22`
-- [SpokesX](https://www.spokesx.com/) — Multi-brand AI spokesperson video studio with reusable AI actors, review workflows, /llms.txt specs, and 18 free zero-upload browser video tools at /tools. — `#video` `#spokesperson` `#marketing` · `2026-12-22`
 
 ---
 
@@ -91,7 +91,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | --- | --- | ---: |
 | `productivity-writing` | Productivity, Notes &amp; Writing | 5 |
 | `marketing-seo-growth` | Marketing, SEO &amp; Growth | 4 |
-| `design-ui-video` | Design, Image, Audio &amp; Video | 29 |
+| `design-ui-video` | Design, Image, Audio &amp; Video | 30 |
 | `research-data` | Research, Search &amp; Data Analysis | 31 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 11 |
 | `open-source-apps` | Open-Source AI Web Apps | 12 |
@@ -104,7 +104,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 - [Productivity, Notes & Writing](#productivity-notes-writing) (5)
 - [Marketing, SEO & Growth](#marketing-seo-growth) (4)
-- [Design, Image, Audio & Video](#design-image-audio-video) (29)
+- [Design, Image, Audio & Video](#design-image-audio-video) (30)
 - [Research, Search & Data Analysis](#research-search-data-analysis) (31)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (11)
 - [Open-Source AI Web Apps](#open-source-ai-web-apps) (12)
@@ -158,6 +158,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [pollinations](https://github.com/pollinations/pollinations) — Your Friendly Open-Source Gen-AI Platform — `★5.4k` · `TypeScript` · `MIT` · `#ai-agents` `#ai-api` `#generative-ai`
 - [skills](https://github.com/scenario-labs/skills) — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that... — `★5.4k` · `Python` · `MIT` · `#3d-models` `#agent-skills` `#ai-agents`
 - [H2o Llmstudio](https://github.com/h2oai/h2o-llmstudio) — H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/ — `★5.2k` · `Python` · `Apache-2.0` · `#ai` `#chatbot` `#chatgpt`
+- [Veselo AI](https://veselo.ai/) — Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#multimodal` `#ai-api` `#mcp`
 - [60db](https://60db.ai/) — Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits. — `#text-to-speech` `#speech-to-text` `#voice-cloning`
 - [Pixmint](https://pixmint.ai/image-to-image) — Use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. Sign-in and credits are required. — `#photo-editing` `#image-to-image` `#design`
 - [PTALK](https://en.ptalkai.com/) — AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#ai-hardware` `#voice-ai` `#translator`
@@ -270,4 +271,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **102** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **103** · Updated: 2026-12-22_

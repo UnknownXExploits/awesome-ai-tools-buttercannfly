@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 102,
+  "entry_count": 103,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2087,6 +2087,30 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-11-10",
       "stars": 0
+    },
+    {
+      "slug": "veselo-ai",
+      "name": "Veselo AI",
+      "url": "https://veselo.ai",
+      "description": "Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools.",
+      "category": "design-ui-video",
+      "tags": [
+        "multimodal",
+        "ai-api",
+        "mcp",
+        "video",
+        "free-tools"
+      ],
+      "github": "https://github.com/KOLAYDER69/veselo-ai",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "KOLAYDER69",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-22",
+      "stars": 0,
+      "language": "JavaScript"
     },
     {
       "slug": "60db",
