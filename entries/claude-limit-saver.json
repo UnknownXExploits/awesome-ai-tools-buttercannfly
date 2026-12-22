@@ -1,0 +1,23 @@
+{
+  "name": "Claude Limit Saver",
+  "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+  "description": "Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver.",
+  "category": "open-source-apps",
+  "tags": [
+    "claude",
+    "cli",
+    "rust",
+    "prompt-compression",
+    "token-optimization"
+  ],
+  "github": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+  "affiliation": true,
+  "submitted_by": "aaqilmohamedkt",
+  "submitted_by_ai": true,
+  "agent": "Muse (AI assistant)",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-22",
+  "stars": 2,
+  "language": "Rust",
+  "license": "MIT"
+}
