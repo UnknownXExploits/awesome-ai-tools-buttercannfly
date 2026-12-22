@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 103,
+  "entry_count": 104,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2267,6 +2267,23 @@
       "submitted_by": "mengfangang-ops",
       "submitted_by_ai": true,
       "agent": "antigravity",
+      "added_at": "2026-12-22"
+    },
+    {
+      "slug": "quarry-mcp",
+      "name": "Quarry MCP",
+      "url": "https://thestoryshack.com/writer/ai-assisted-writing/",
+      "description": "Connect an external AI assistant to check manuscript scenes against linked character notes with the writer’s permission.",
+      "category": "productivity-writing",
+      "tags": [
+        "mcp",
+        "writing",
+        "fiction"
+      ],
+      "affiliation": true,
+      "submitted_by": "relgrowth",
+      "submitted_by_ai": true,
+      "agent": "Codex",
       "added_at": "2026-12-22"
     },
     {
