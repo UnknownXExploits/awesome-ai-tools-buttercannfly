@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-108-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-109-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`108` active · `95` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`109` active · `95` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (4)](#marketing-seo-growth) · [Design, Image, Audio & Video (30)](#design-image-audio-video) · [Research, Search & Data Analysis (33)](#research-search-data-analysis) · [Workflow Automation & No-Code (11)](#workflow-automation-no-code) · [Open-Source AI Web Apps (12)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (2)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (8)](#other-ai-tools-products)
+[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (5)](#marketing-seo-growth) · [Design, Image, Audio & Video (30)](#design-image-audio-video) · [Research, Search & Data Analysis (33)](#research-search-data-analysis) · [Workflow Automation & No-Code (11)](#workflow-automation-no-code) · [Open-Source AI Web Apps (12)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (2)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (8)](#other-ai-tools-products)
 
 ---
 
@@ -68,6 +68,7 @@
 - [Agent Squad](https://github.com/2FastLabs/agent-squad) — Flexible and powerful framework for managing multiple AI agents and handling complex conversations — `★7.8k` · `Python` · `Apache-2.0` · `#agentic-ai` `#agents` `#ai-agents`
 - [Adspy](https://www.adspy.sh/) — Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand's public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS. — `#advertising` `#ad-research` `#mcp`
 - [FirstSales](https://firstsales.io/) — AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. — `#sales` `#cold-email` `#outreach`
+- [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) — Search LinkedIn and Meta ads by advertiser or phrase in Claude or ChatGPT. Open the original ad to check its copy and compare the offer with the landing page. — `#advertising` `#research` `#linkedin`
 
 ### Design, Image, Audio & Video
 
@@ -253,4 +254,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **108** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **109** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
