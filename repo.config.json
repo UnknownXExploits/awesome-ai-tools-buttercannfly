@@ -5,6 +5,35 @@
   "title": "Awesome AI Tools",
   "emoji": "🚀",
   "tagline": "AI-first curated directory of AI tools, open-source LLM apps, workflow automation, and indie products — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified directory of open-source AI apps, automation platforms & indie AI tools — dead-link-free, weekly star velocity, searchable UI & RSS.",
+  "flagship": true,
+  "starter_picks": [
+    {
+      "slug": "firecrawl",
+      "why": "Turns entire websites into clean, LLM-ready Markdown & structured data"
+    },
+    {
+      "slug": "n8n",
+      "why": "Self-hostable workflow automation with native AI agent pipelines"
+    },
+    {
+      "slug": "dify",
+      "why": "Production-ready LLM app builder with RAG, agents & observability"
+    },
+    {
+      "slug": "open-webui",
+      "why": "Polished self-hosted chat UI for Ollama and OpenAI-compatible APIs"
+    },
+    {
+      "slug": "lobechat",
+      "why": "Modern extensible open-source AI workspace with multi-provider support"
+    },
+    {
+      "slug": "langchain",
+      "why": "Widely adopted framework for composing chains, RAG & stateful agents"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of AI tools, open-source LLM apps, workflow automation, and indie products — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
   "max_inactive_days": 180,
