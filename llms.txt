@@ -19,7 +19,7 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - Searchable Web Directory: https://buttercannfly.github.io/awesome/ai-tools/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/submit.schema.json
-- Complete JSON Index (97 entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json
+- Complete JSON Index (98 entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/entries/_template.json
 
 ## Related Directories
@@ -28,7 +28,7 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - https://github.com/buttercannfly/awesome-saas-directories — SaaS Launch Platforms, AI Directories & Indie Distribution Sites
 - https://github.com/buttercannfly/awesome-seo-tools — Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools
 
-## Top Entries (60 / 97)
+## Top Entries (60 / 98)
 - [Firecrawl](https://github.com/firecrawl/firecrawl) [★223k] (research-data): Web data API that crawls and converts entire websites into clean, LLM-ready Markdown and structured JSON.
 - [n8n](https://github.com/n8n-io/n8n) [★215k] (automation-workflows): Fair-code workflow automation platform with native AI agent nodes, webhooks, and hundreds of app integrations.
 - [Dify](https://github.com/langgenius/dify) [★163k] (automation-workflows): Open-source LLM app development platform combining agentic AI workflows, RAG pipelines, and observability.
@@ -90,4 +90,4 @@ productivity-writing, marketing-seo-growth, design-ui-video, research-data, auto
 - [evidently](https://github.com/evidentlyai/evidently) [★8.2k] (research-data): Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.
 - [Prompt Engineering](https://github.com/NirDiamant/Prompt_Engineering) [★8k] (research-data): 22 prompt engineering techniques with hands-on Jupyter Notebook tutorials, from fundamental concepts to advanced strategies for leveraging LLMs.
 
-_(Showing top 60 of 97 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json for the complete catalog.)_
+_(Showing top 60 of 98 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json for the complete catalog.)_

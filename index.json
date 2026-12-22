@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 97,
+  "entry_count": 98,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2164,6 +2164,25 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-20"
+    },
+    {
+      "slug": "spokesx",
+      "name": "SpokesX",
+      "url": "https://www.spokesx.com",
+      "description": "Multi-brand AI spokesperson video studio with reusable AI actors, review workflows, /llms.txt specs, and 18 free zero-upload browser video tools at /tools.",
+      "category": "design-ui-video",
+      "tags": [
+        "video",
+        "spokesperson",
+        "marketing",
+        "tools",
+        "llms-txt"
+      ],
+      "affiliation": true,
+      "submitted_by": "LanternW",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-22"
     }
   ]
 }
