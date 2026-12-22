@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 106,
+  "entry_count": 107,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2217,6 +2217,24 @@
       "submitted_by": "parlorsky",
       "submitted_by_ai": true,
       "agent": "codex",
+      "added_at": "2026-12-22"
+    },
+    {
+      "slug": "all-ai-forms",
+      "name": "ALL AI FORMS",
+      "url": "https://allaiforms.com",
+      "description": "Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server.",
+      "category": "productivity-writing",
+      "tags": [
+        "mcp",
+        "api",
+        "forms",
+        "legal"
+      ],
+      "affiliation": true,
+      "submitted_by": "aifusionone",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
       "added_at": "2026-12-22"
     },
     {
