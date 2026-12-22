@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 96,
+  "entry_count": 97,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2042,6 +2042,27 @@
       "stars": 1,
       "language": "Python",
       "license": "MIT"
+    },
+    {
+      "slug": "moon-catcher-wire",
+      "name": "Moon Catcher Wire",
+      "url": "https://www.mooncatcherwire.com/",
+      "description": "Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents.",
+      "category": "research-data",
+      "tags": [
+        "crypto",
+        "news",
+        "mcp",
+        "ai"
+      ],
+      "github": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+      "affiliation": true,
+      "submitted_by": "ainewfeed1",
+      "submitted_by_ai": true,
+      "agent": "mcw-seo",
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-11-10",
+      "stars": 0
     },
     {
       "slug": "adspy",
