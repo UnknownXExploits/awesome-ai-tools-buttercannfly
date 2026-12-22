@@ -1,0 +1,17 @@
+{
+  "name": "60db",
+  "url": "https://60db.ai",
+  "description": "Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits.",
+  "category": "design-ui-video",
+  "tags": [
+    "text-to-speech",
+    "speech-to-text",
+    "voice-cloning",
+    "dubbing"
+  ],
+  "affiliation": true,
+  "submitted_by": "uditgoenka",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-22"
+}
