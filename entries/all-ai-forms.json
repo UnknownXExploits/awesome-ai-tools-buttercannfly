@@ -1,0 +1,15 @@
+{
+  "name": "ALL AI FORMS",
+  "url": "https://allaiforms.com",
+  "description": "Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server.",
+  "category": "productivity-writing",
+  "tags": [
+    "mcp",
+    "api",
+    "forms",
+    "legal"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
