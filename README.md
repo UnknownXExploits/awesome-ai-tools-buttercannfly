@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-95-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-96-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **95** live-verified entries · **90** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **96** live-verified entries · **90** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -75,13 +75,13 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 ## 🆕 Recently Added
 
 - [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `#ai-tutor` `#self-study` `#education` · `2026-12-22`
+- [PTALK](https://en.ptalkai.com/) — AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#ai-hardware` `#voice-ai` `#translator` · `2026-12-22`
 - [Nexior](https://github.com/AceDataCloud/Nexior) — Self-hostable web and desktop workspace for reference-image editing and video drafts. The MIT-licensed app uses an Ace Data Cloud API key for metered media generation. — `★404` · `Vue` · `MIT` · `#self-hosted` `#image-editing` `#video` · `2026-12-21`
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★57` · `Go` · `MIT` · `#ai-gateway` `#self-hosted` `#openai` · `2026-12-21`
 - [AI K-Stock Data](https://aikstockdata.com/) — Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes. — `★6` · `JavaScript` · `MIT` · [GitHub](https://github.com/na77tech-creator/aikstockdata) · `#mcp` `#finance` `#korean-stocks` · `2026-12-21`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — 16 free client-side clinical and WHO Asia-Pacific nutrition calculators plus a 15-language health directory, OpenAPI 3.1 spec, /llms.txt, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#health` `#calculators` `#mcp` · `2026-12-21`
 - [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp` · `2026-12-21`
 - [Adspy](https://www.adspy.sh/) — Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand's public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS. — `#advertising` `#ad-research` `#mcp` · `2026-12-21`
-- [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. · `2026-12-21`
 
 ---
 
@@ -91,7 +91,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | --- | --- | ---: |
 | `productivity-writing` | Productivity, Notes &amp; Writing | 5 |
 | `marketing-seo-growth` | Marketing, SEO &amp; Growth | 3 |
-| `design-ui-video` | Design, Image, Audio &amp; Video | 25 |
+| `design-ui-video` | Design, Image, Audio &amp; Video | 26 |
 | `research-data` | Research, Search &amp; Data Analysis | 30 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 11 |
 | `open-source-apps` | Open-Source AI Web Apps | 11 |
@@ -104,7 +104,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 - [Productivity, Notes & Writing](#productivity-notes-writing) (5)
 - [Marketing, SEO & Growth](#marketing-seo-growth) (3)
-- [Design, Image, Audio & Video](#design-image-audio-video) (25)
+- [Design, Image, Audio & Video](#design-image-audio-video) (26)
 - [Research, Search & Data Analysis](#research-search-data-analysis) (30)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (11)
 - [Open-Source AI Web Apps](#open-source-ai-web-apps) (11)
@@ -157,6 +157,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [pollinations](https://github.com/pollinations/pollinations) — Your Friendly Open-Source Gen-AI Platform — `★5.4k` · `TypeScript` · `MIT` · `#ai-agents` `#ai-api` `#generative-ai`
 - [skills](https://github.com/scenario-labs/skills) — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that... — `★5.4k` · `Python` · `MIT` · `#3d-models` `#agent-skills` `#ai-agents`
 - [H2o Llmstudio](https://github.com/h2oai/h2o-llmstudio) — H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/ — `★5.2k` · `Python` · `Apache-2.0` · `#ai` `#chatbot` `#chatgpt`
+- [PTALK](https://en.ptalkai.com/) — AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#ai-hardware` `#voice-ai` `#translator`
 - [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Research, Search & Data Analysis
@@ -263,4 +264,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **95** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **96** · Updated: 2026-12-22_

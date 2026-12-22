@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 95,
+  "entry_count": 96,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2095,6 +2095,25 @@
       "submitted_by_ai": true,
       "agent": "Codex",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "ptalk",
+      "name": "PTALK",
+      "url": "https://en.ptalkai.com/",
+      "description": "AI voice hardware OEM/ODM platform and consumer smart devices across nine languages, including interactive AI toys, cultural-tourism audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.",
+      "category": "design-ui-video",
+      "tags": [
+        "ai-hardware",
+        "voice-ai",
+        "translator",
+        "iot",
+        "multilingual"
+      ],
+      "affiliation": true,
+      "submitted_by": "mengfangang-ops",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-22"
     },
     {
       "slug": "remynd",
