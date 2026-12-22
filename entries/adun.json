@@ -1,0 +1,16 @@
+{
+  "name": "Adun",
+  "url": "https://adun.dev/",
+  "description": "Adun is an AI tutor that checks your reasoning and gives you a new problem to try.",
+  "category": "indie-micro-saas",
+  "tags": [
+    "ai-tutor",
+    "self-study",
+    "education"
+  ],
+  "affiliation": true,
+  "submitted_by": "parlorsky",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-22"
+}

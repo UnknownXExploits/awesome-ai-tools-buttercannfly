@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-94-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-95-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-tools/](https://buttercannfly.github.io/awesome/ai-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **94** live-verified entries · **90** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **95** live-verified entries · **90** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -74,6 +74,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 ## 🆕 Recently Added
 
+- [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `#ai-tutor` `#self-study` `#education` · `2026-12-22`
 - [Nexior](https://github.com/AceDataCloud/Nexior) — Self-hostable web and desktop workspace for reference-image editing and video drafts. The MIT-licensed app uses an Ace Data Cloud API key for metered media generation. — `★404` · `Vue` · `MIT` · `#self-hosted` `#image-editing` `#video` · `2026-12-21`
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★57` · `Go` · `MIT` · `#ai-gateway` `#self-hosted` `#openai` · `2026-12-21`
 - [AI K-Stock Data](https://aikstockdata.com/) — Free Korean stock and DART disclosure data for AI agents, with a keyless remote MCP server and daily confirmed closes. — `★6` · `JavaScript` · `MIT` · [GitHub](https://github.com/na77tech-creator/aikstockdata) · `#mcp` `#finance` `#korean-stocks` · `2026-12-21`
@@ -81,7 +82,6 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp` · `2026-12-21`
 - [Adspy](https://www.adspy.sh/) — Adspy is an MCP server for ad research: ask Claude, ChatGPT, Claude Code or Codex about a brand's public Meta and Google ads and its organic TikTok and YouTube posts (Instagram in Claude or Codex). Answers carry counts and dates, never spend or ROAS. — `#advertising` `#ad-research` `#mcp` · `2026-12-21`
 - [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. · `2026-12-21`
-- [SealedIn](https://sealedin.ai/) — Privacy-focused AI router with no account or registration, uncensored models and abliterated routes. Free public MCP discovery provides models, prices and API docs; inference is prepaid. — `#privacy` `#ai-router` `#mcp` · `2026-12-20`
 
 ---
 
@@ -95,7 +95,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 | `research-data` | Research, Search &amp; Data Analysis | 30 |
 | `automation-workflows` | Workflow Automation &amp; No-Code | 11 |
 | `open-source-apps` | Open-Source AI Web Apps | 11 |
-| `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 1 |
+| `indie-micro-saas` | Indie AI Products &amp; Micro-SaaS | 2 |
 | `other` | Other AI Tools &amp; Products | 8 |
 
 ---
@@ -108,7 +108,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 - [Research, Search & Data Analysis](#research-search-data-analysis) (30)
 - [Workflow Automation & No-Code](#workflow-automation-no-code) (11)
 - [Open-Source AI Web Apps](#open-source-ai-web-apps) (11)
-- [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (1)
+- [Indie AI Products & Micro-SaaS](#indie-ai-products-micro-saas) (2)
 - [Other AI Tools & Products](#other-ai-tools-products) (8)
 
 ---
@@ -222,6 +222,7 @@ gh issue create --repo buttercannfly/awesome-ai-tools \
 
 ### Indie AI Products & Micro-SaaS
 
+- [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `#ai-tutor` `#self-study` `#education`
 - [Beiluo API / 北洛API](https://beiluoxi.xyz/) — Paid, independent third-party multi-model API service for developers, with API documentation and published model pricing. Operator-authorized submission prepared with AI assistance. — `#api` `#developer-tools` `#llm`
 
 ### Other AI Tools & Products
@@ -262,4 +263,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **94** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **95** · Updated: 2026-12-22_
