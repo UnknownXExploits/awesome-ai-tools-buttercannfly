@@ -1,0 +1,14 @@
+{
+  "name": "Pixmint",
+  "url": "https://pixmint.ai/image-to-image",
+  "description": "Use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. Sign-in and credits are required.",
+  "category": "design-ui-video",
+  "tags": [
+    "photo-editing",
+    "image-to-image",
+    "design"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
