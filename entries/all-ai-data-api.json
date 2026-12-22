@@ -1,0 +1,17 @@
+{
+  "name": "All AI Data API",
+  "url": "https://allai-api.allaihq.workers.dev",
+  "description": "Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial.",
+  "category": "productivity-writing",
+  "tags": [
+    "mcp",
+    "api",
+    "documents",
+    "productivity"
+  ],
+  "github": "https://github.com/aifusionone/allai-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
