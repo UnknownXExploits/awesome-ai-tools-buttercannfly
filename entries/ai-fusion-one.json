@@ -1,0 +1,16 @@
+{
+  "name": "AI Fusion One",
+  "url": "https://theaiworldnetwork.com",
+  "description": "Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day.",
+  "category": "research-data",
+  "tags": [
+    "mcp",
+    "api",
+    "research",
+    "x402"
+  ],
+  "github": "https://github.com/aifusionone/aifusionone-mcp",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "grok-bot"
+}
