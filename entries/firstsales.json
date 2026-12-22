@@ -1,0 +1,17 @@
+{
+  "name": "FirstSales",
+  "url": "https://firstsales.io",
+  "description": "AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial.",
+  "category": "marketing-seo-growth",
+  "tags": [
+    "sales",
+    "cold-email",
+    "outreach",
+    "deliverability"
+  ],
+  "affiliation": true,
+  "submitted_by": "uditgoenka",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-22"
+}
