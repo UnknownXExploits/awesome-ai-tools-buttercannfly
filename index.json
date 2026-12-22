@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 107,
+  "entry_count": 108,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2119,6 +2119,29 @@
       "added_at": "2026-12-22",
       "pushed_at": "2026-12-03",
       "stars": 0
+    },
+    {
+      "slug": "all-ai-data-api",
+      "name": "All AI Data API",
+      "url": "https://allai-api.allaihq.workers.dev",
+      "description": "Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial.",
+      "category": "productivity-writing",
+      "tags": [
+        "mcp",
+        "api",
+        "documents",
+        "productivity"
+      ],
+      "github": "https://github.com/aifusionone/allai-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "aifusionone",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-09",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "moon-catcher-wire",

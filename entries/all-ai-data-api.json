@@ -12,6 +12,11 @@
   "github": "https://github.com/aifusionone/allai-mcp",
   "license": "MIT",
   "affiliation": true,
+  "submitted_by": "aifusionone",
   "submitted_by_ai": true,
-  "agent": "grok-bot"
+  "agent": "grok-bot",
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-09",
+  "stars": 0,
+  "language": "Python"
 }

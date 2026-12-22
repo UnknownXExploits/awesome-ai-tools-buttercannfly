@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-107-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-108-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`107` active · `94` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`108` active · `95` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -33,17 +33,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
 - [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver. — `★2` · `Rust` · `MIT` · `2026-12-22` · `#claude` `#cli` `#rust`
+- [All AI Data API](https://allai-api.allaihq.workers.dev/) — Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial. — `★0` · `Python` · `MIT` · [GitHub](https://github.com/aifusionone/allai-mcp) · `2026-12-22` · `#mcp` `#api` `#documents`
 - [Veselo AI](https://veselo.ai/) — Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `2026-12-22` · `#multimodal` `#ai-api` `#mcp`
 - [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day. — `★0` · [GitHub](https://github.com/aifusionone/aifusionone-mcp) · `2026-12-22` · `#mcp` `#api` `#research`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/) — Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. — `★0` · [GitHub](https://github.com/TEA-Core/mooncatcherwire-mcp) · `2026-12-22` · `#crypto` `#news` `#mcp`
 - [60db](https://60db.ai/) — Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits. — `2026-12-22` · `#text-to-speech` `#speech-to-text` `#voice-cloning`
-- [Adun](https://adun.dev/) — Adun is an AI tutor that checks your reasoning and gives you a new problem to try. — `2026-12-22` · `#ai-tutor` `#self-study` `#education`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (7)](#productivity-notes-writing) · [Marketing, SEO & Growth (4)](#marketing-seo-growth) · [Design, Image, Audio & Video (30)](#design-image-audio-video) · [Research, Search & Data Analysis (33)](#research-search-data-analysis) · [Workflow Automation & No-Code (11)](#workflow-automation-no-code) · [Open-Source AI Web Apps (12)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (2)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (8)](#other-ai-tools-products)
+[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (4)](#marketing-seo-growth) · [Design, Image, Audio & Video (30)](#design-image-audio-video) · [Research, Search & Data Analysis (33)](#research-search-data-analysis) · [Workflow Automation & No-Code (11)](#workflow-automation-no-code) · [Open-Source AI Web Apps (12)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (2)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (8)](#other-ai-tools-products)
 
 ---
 
@@ -58,6 +58,7 @@
 - [Megatron LM](https://github.com/NVIDIA/Megatron-LM) — Framework for distributed pre-training and post-training of generative AI models. — `★18.8k` · `Python` · `#distributed-training` `#generative-ai` `#large-language-models`
 - [inkos](https://github.com/Narcooo/inkos) — Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content — `★11.8k` · `TypeScript` · `AGPL-3.0` · `#ai` `#ai-agent` `#ai-game`
 - [learning](https://github.com/amitness/learning) — A log of things I'm learning — `★7k` · `MIT` · `#deep-learning` `#generative-ai` `#learning-resources`
+- [All AI Data API](https://allai-api.allaihq.workers.dev/) — Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial. — `★0` · `Python` · `MIT` · [GitHub](https://github.com/aifusionone/allai-mcp) · `#mcp` `#api` `#documents`
 - [ALL AI FORMS](https://allaiforms.com/) — Catalog of 7,727 blank U.S. government and court forms, contract templates and guides with official source links, searchable through a free read-only API and remote MCP server. — `#mcp` `#api` `#forms`
 - [Quarry MCP](https://thestoryshack.com/writer/ai-assisted-writing/) — Connect an external AI assistant to check manuscript scenes against linked character notes with the writer’s permission. — `#mcp` `#writing` `#fiction`
 
@@ -252,4 +253,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **107** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **108** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
