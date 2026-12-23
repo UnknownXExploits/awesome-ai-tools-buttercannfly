@@ -1,0 +1,17 @@
+{
+  "name": "BulkPublish",
+  "url": "https://www.bulkpublish.com",
+  "description": "Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms.",
+  "category": "marketing-seo-growth",
+  "tags": [
+    "social-media",
+    "scheduling",
+    "mcp",
+    "marketing"
+  ],
+  "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "azeemkafridi",
+  "submitted_by_ai": false
+}
