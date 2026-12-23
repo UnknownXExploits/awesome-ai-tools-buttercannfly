@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 110,
+  "entry_count": 111,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -2075,6 +2075,27 @@
       "stars": 2,
       "language": "Rust",
       "license": "MIT"
+    },
+    {
+      "slug": "bulkpublish",
+      "name": "BulkPublish",
+      "url": "https://www.bulkpublish.com",
+      "description": "Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "social-media",
+        "scheduling",
+        "mcp",
+        "marketing"
+      ],
+      "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "azeemkafridi",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-15",
+      "stars": 1
     },
     {
       "slug": "virtual-ai-factory",
