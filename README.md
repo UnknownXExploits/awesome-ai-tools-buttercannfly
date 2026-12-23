@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-111-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-112-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`111` active · `96` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`112` active · `96` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -34,16 +34,16 @@
 
 - [BulkPublish](https://www.bulkpublish.com/) — Social media scheduling and publishing platform with a hosted MCP server for drafting, scheduling, publishing and analyzing posts across 15 social platforms. — `★1` · `MIT` · [GitHub](https://github.com/bulkpublish/bulkpublish-ai-toolkit) · `2026-12-23` · `#social-media` `#scheduling` `#mcp`
 - [Aura Effects](https://auraeffects.com/) — Free AI image tool: generate 2K glowing gradient aura wallpapers from a prompt, or upload a photo to add a glowing aura outline (1 free image/day, no sign-up to browse). — `2026-12-23`
+- [RedCopilot](https://redcopilot.certifiedkarma.com/) — AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. — `2026-12-23` · `#reddit` `#market-research` `#social-listening`
 - [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver. — `★2` · `Rust` · `MIT` · `2026-12-22` · `#claude` `#cli` `#rust`
 - [All AI Data API](https://allai-api.allaihq.workers.dev/) — Hosted remote MCP server and API for agents that generate finished PDF and Word documents, invoices and quotes and run small-business calculators. 1,385 tools, free daily trial. — `★0` · `Python` · `MIT` · [GitHub](https://github.com/aifusionone/allai-mcp) · `2026-12-22` · `#mcp` `#api` `#documents`
 - [Veselo AI](https://veselo.ai/) — Multimodal AI platform with an OpenAI and Anthropic-compatible API across 205 models, OAuth 2.1 remote MCP server, studio for video/image/voice/music, and 83 free online tools. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `2026-12-22` · `#multimodal` `#ai-api` `#mcp`
-- [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day. — `★0` · [GitHub](https://github.com/aifusionone/aifusionone-mcp) · `2026-12-22` · `#mcp` `#api` `#research`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (6)](#marketing-seo-growth) · [Design, Image, Audio & Video (30)](#design-image-audio-video) · [Research, Search & Data Analysis (33)](#research-search-data-analysis) · [Workflow Automation & No-Code (11)](#workflow-automation-no-code) · [Open-Source AI Web Apps (12)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (2)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (9)](#other-ai-tools-products)
+[Productivity, Notes & Writing (8)](#productivity-notes-writing) · [Marketing, SEO & Growth (6)](#marketing-seo-growth) · [Design, Image, Audio & Video (30)](#design-image-audio-video) · [Research, Search & Data Analysis (34)](#research-search-data-analysis) · [Workflow Automation & No-Code (11)](#workflow-automation-no-code) · [Open-Source AI Web Apps (12)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (2)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (9)](#other-ai-tools-products)
 
 ---
 
@@ -139,6 +139,7 @@
 - [AI Fusion One](https://theaiworldnetwork.com/) — Hosted remote MCP server and API for agents with 366 live pay-per-call services for company and product lookups, supplier verification and public-data checks. 3 free trial calls a day. — `★0` · [GitHub](https://github.com/aifusionone/aifusionone-mcp) · `#mcp` `#api` `#research`
 - [Moon Catcher Wire](https://www.mooncatcherwire.com/) — Crypto news board that ranks stories by AI market-impact score, with a daily blog, RSS feeds and a free read-only MCP server for AI agents. — `★0` · [GitHub](https://github.com/TEA-Core/mooncatcherwire-mcp) · `#crypto` `#news` `#mcp`
 - [AllAITools.app](https://allaitools.app/) — Source-verified directory of 107 AI tools across 18 categories with side-by-side pricing comparison, browser-local AI stacks, and Markdown endpoints. — `#ai-directory` `#ai-tools` `#comparison`
+- [RedCopilot](https://redcopilot.certifiedkarma.com/) — AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. — `#reddit` `#market-research` `#social-listening`
 
 ### Workflow Automation & No-Code
 
@@ -256,4 +257,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **111** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **112** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_

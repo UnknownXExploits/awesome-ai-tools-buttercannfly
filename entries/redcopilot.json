@@ -1,0 +1,16 @@
+{
+  "name": "RedCopilot",
+  "url": "https://redcopilot.certifiedkarma.com/",
+  "description": "AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server.",
+  "category": "research-data",
+  "tags": [
+    "reddit",
+    "market-research",
+    "social-listening",
+    "mcp"
+  ],
+  "affiliation": true,
+  "submitted_by": "certifiedkarma",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-23"
+}
